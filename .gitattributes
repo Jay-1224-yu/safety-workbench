@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+# 这里的 JSON 按原始字节校验，不统一转换行尾。
+knowledge_data/supplements/*.json -text
+knowledge_data/supplements/SHA256SUMS -text
+knowledge_data/SHA256SUMS -text
+
+# 不对二进制文件应用文本转换和文本合并。
+*.onnx binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.pdf binary
+*.docx binary
+*.mp4 binary
+*.srt text eol=lf

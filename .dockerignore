@@ -1,0 +1,14 @@
+*
+!requirements*.txt
+!constraints-*.txt
+!backend/
+!web/
+!demo/
+!main.py
+!models/
+!sql/
+!tools/
+!tests/
+**/__pycache__/
+**/*.pyc
+**/.env

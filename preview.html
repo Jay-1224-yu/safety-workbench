@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file:; script-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>安全监管 · 离线预览</title>
+  <link rel="icon" href="web/logo.svg">
+  <link rel="stylesheet" href="web/preview.css">
+  <script defer src="web/preview.js"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="brand"><img src="web/logo.svg" width="34" height="34" alt="">安全监管</div>
+    <span>离线预览 · 合成样例</span>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>AI 现场巡检</h1>
+      <label>晴川科创中心二期
+        <select id="point" aria-label="选择巡检位置">
+          <option value="edge">五层南侧临边</option>
+          <option value="opening">六层预留洞口</option>
+        </select>
+      </label>
+    </div>
+    <section class="example" aria-label="巡检样例">
+      <div class="media">
+        <figure>
+          <img id="photo" src="demo/assets/edge-before.png" alt="楼层护栏中间存在缺口" width="1536" height="1024">
+          <div class="box" aria-hidden="true"><span id="mark">临边缺口</span></div>
+        </figure>
+        <div class="options" role="group" aria-label="切换证据图">
+          <button type="button" data-photo="original" aria-pressed="false">原图</button>
+          <button type="button" data-photo="marked" aria-pressed="true">识别标注</button>
+          <button type="button" data-photo="after" aria-pressed="false">整改对照</button>
+        </div>
+      </div>
+      <div class="description" aria-live="polite">
+        <div class="status" id="status">高风险 · 待人工复核</div>
+        <h2 id="finding">楼层临边防护中断</h2>
+        <p id="fact">两段黄色护栏间存在缺口，横杆和踢脚板在这里中断。</p>
+        <h3 id="section">楼层防护巡检清单（演示） · 第一条</h3>
+        <blockquote id="quote">楼层临边防护应连续。发现护栏中断、缺口或连接松动时，记录楼层、方位和相邻立柱，交由负责人现场核实。</blockquote>
+        <p class="fine">识别结果为预设，条款为自编样例，不适用于实际工程判定。</p>
+      </div>
+    </section>
+    <section class="gallery" aria-labelledby="screens">
+      <h2 id="screens">工作台实机截图</h2>
+      <div class="choices" role="group" aria-label="切换工作台截图">
+        <button data-shot="inspection" aria-pressed="true">识别报告</button>
+        <button data-shot="knowledge" aria-pressed="false">规范知识库</button>
+        <button data-shot="assistant" aria-pressed="false">数字员工</button>
+        <button data-shot="overview" aria-pressed="false">监管总览</button>
+        <button data-shot="mobile" aria-pressed="false">手机版</button>
+      </div>
+      <p id="caption">对照现场画面和隐患位置，查看证据与引用原文。</p>
+      <a id="large" href="docs/screenshots/inspection.png" target="_blank" rel="noopener" aria-label="在新标签页中放大截图">
+        <img loading="lazy" id="screen" src="docs/screenshots/inspection.png" alt="识别报告">
+      </a>
+    </section>
+    <footer>此页面不连接服务器。要体验真实检索和会话，请按 README 启动本地演示。</footer>
+  </main>
+</body>
+</html>

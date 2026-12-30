@@ -1,0 +1,3 @@
+ALTER TABLE task
+    ADD COLUMN deleted_at DATETIME(3) NULL COMMENT '巡检批次删除时间',
+    ADD COLUMN deleted_by BIGINT UNSIGNED NULL COMMENT '删除账号';

@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+:root {
+  --danger: #c92e35; --ink: #191c24; --blue: #0066d6; --muted: #596172; --line: #e7e9ef; --bg: #f5f6fa;
+  font: 15px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif;
+  color: var(--ink); background: var(--bg); font-variant-numeric: tabular-nums;
+  scrollbar-color: #a4afbd var(--bg);
+}
+body { max-width: 1248px; margin: auto; padding-inline: 36px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+::selection { color: white; background: var(--blue); }
+header, .heading, .brand, .options, .choices, label { display: flex; align-items: center; gap: 12px; }
+header, .heading { justify-content: space-between; }
+header { border-bottom: 1px solid var(--line); padding-block: 22px; }
+.brand { font-size: 20px; font-weight: 700; }
+header span, label, footer, .fine, #caption, blockquote { color: var(--muted); }
+button, select { font: inherit; color: var(--ink); background: white; border: 1px solid var(--line); border-radius: 11px; padding: 8px 18px; min-height: 44px; cursor: pointer; }
+button:hover { background: #edf5ff; color: var(--blue); }
+button[aria-pressed=true] { background: var(--blue); border-color: var(--blue); color: white; }
+.heading { margin: 28px 0 20px; flex-wrap: wrap; }
+h1, h2, h3, p, blockquote, figure { margin: 0; }
+h1 { font-size: 32px; letter-spacing: -.015em; }
+h2 { font-size: 20px; }
+.example { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(345px, 1fr); background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 7px 28px #2037540a; }
+.media { position: relative; align-self: center; }
+figure { position: relative; }
+figure img { display: block; width: 100%; height: auto; }
+.box { position: absolute; left: 37.8%; top: 42.5%; width: 25.9%; height: 23.8%; border: 3px solid var(--danger); background: color-mix(in srgb, var(--danger) 9%, transparent); }
+.box.opening { left: 38.5%; top: 46.6%; width: 50.4%; height: 31.9%; }
+.box span { position: absolute; left: -3px; bottom: 100%; color: white; background: var(--danger); border-radius: 9px 9px 0 0; font-size: 13px; padding: 2px 9px; white-space: nowrap; }
+.options { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); border-radius: 13px; padding: 4px; gap: 3px; background: var(--bg); box-shadow: 0 3px 12px color-mix(in srgb, var(--ink) 13%, transparent); }
+.options button { white-space: nowrap; font-size: 14px; border: none; padding: 7px 16px; min-height: 40px; }
+.options button[aria-pressed=false] { background: transparent; }
+.description { text-wrap: pretty; padding: clamp(24px, 3vw, 42px); align-self: center; }
+.status { color: var(--danger); font-size: 14px; font-weight: 600; }
+.status.review { color: #b35400; }
+.description h2 { margin-block: 8px 10px; }
+.description h3 { font-size: 15px; border-top: 1px solid var(--line); padding-top: 22px; margin-block: 24px 8px; }
+blockquote { line-height: 1.8; }
+.fine { font-size: 13px; margin-top: 24px; }
+.gallery { margin-top: 36px; }
+.choices { flex-wrap: wrap; gap: 8px; margin-block: 16px 12px; }
+#large { display: block; margin-top: 16px; cursor: zoom-in; }
+#screen { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 13px; }
+#screen.mobile { max-width: 390px; margin-inline: auto; }
+footer { border-top: 1px solid var(--line); padding-block: 22px 36px; margin-top: 30px; font-size: 14px; }
+@media (max-width: 950px) {
+  .example { grid-template-columns: 1fr; }
+  .description { padding: 24px; }
+}
+@media (max-width: 640px) {
+  body { padding-inline: 16px; }
+  .brand { gap: 7px; font-size: 16px; }
+  header { padding-block: 16px; }
+  header span { font-size: 12px; }
+  .heading { margin: 20px 0 16px; }
+  label { flex-wrap: wrap; gap: 8px; font-size: 14px; }
+  h1 { font-size: 26px; }
+  h2 { font-size: 20px; }
+  .options { position: static; transform: none; border-radius: 0; box-shadow: none; }
+  .options button { flex: 1; padding-inline: 6px; min-height: 44px; }
+  .choices button, select { font-size: 14px; padding-inline: 12px; }
+  .description { padding: 18px; }
+  .description h3 { padding-top: 16px; margin-top: 18px; }
+  .gallery { margin-top: 24px; }
+}

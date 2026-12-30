@@ -1,0 +1,62 @@
+# 安全监管工作台
+# 只排除根目录的媒体和运行产物，保留 backend/video/ 等同名源码。
+/.runtime/
+/.verification/
+/verification-run/
+/uploads/
+/image/
+/video/
+/output/
+/tmp/
+/税号查询/
+
+# 本机环境、工具与个人资料
+/.venv/
+/.idea/
+/.impeccable/
+/AGENTS.md
+/docs/*面试*.md
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# 凭据、日志与本地数据库。示例配置中只放空值或假数据。
+.env
+.env.*
+!.env.example
+*.log
+*.log.*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# 只随仓库分发已核对的 OpenCV Zoo 权重，规范原件与本机资料保留在本地。
+/knowledge_data/
+/models/*.onnx
+!/models/object_detection_nanodet_2022nov.onnx
+
+# 本地开发、隔离试验与发行包
+/.local/
+/dist/
+/.cache/
+/playwright-report/
+/test-results/
+node_modules/
+
+# 排除实录原片及剪辑中间件，仅保留审核后的演示视频
+*.webm
+*.mkv
+*.mov
+*.mp4
+!/docs/demo/safety-workbench.mp4

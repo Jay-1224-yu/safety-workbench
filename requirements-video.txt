@@ -1,0 +1,5 @@
+av>=19.1,<20
+numpy>=2,<3
+opencv-python-headless>=4.12,<5
+# 本机 CPU 推理加速，其他平台可直接用 OpenCV DNN
+openvino>=2026.5,<2027; sys_platform == 'win32' and platform_machine == 'AMD64'

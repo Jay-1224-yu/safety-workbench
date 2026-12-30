@@ -1,0 +1,4 @@
+-r requirements.txt
+-r requirements-sms.txt
+# TestClient and the SDK simulators used by the integration suite
+httpx2>=2,<3

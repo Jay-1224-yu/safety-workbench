@@ -1,0 +1,173 @@
+.draftActions {
+  margin-block: 10px 16px;
+}
+.draftActions button {
+  background: var(--paper);
+  color: var(--blue);
+}
+.draftActions button:hover {
+  background: color-mix(in srgb, var(--blue) 8%, var(--paper));
+}
+dialog.agentDraft {
+  width: min(740px, 94vw);
+}
+.agentDraft fieldset {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+}
+.agentDraft button {
+  min-height: 44px;
+}
+.agentDraft .dialogHead button {
+  width: 44px;
+}
+.agentDraft .draftBoundary {
+  margin-bottom: 16px;
+}
+.agentDraft label {
+  margin-bottom: 10px;
+}
+.agentDraft .draftFilters {
+  display: grid;
+  grid-template-columns: .9fr 1.12fr 1.25fr;
+  gap: 0 14px;
+}
+.agentDraft [hidden] {
+  display: none;
+}
+.agentDraft details,
+.agentDraft [data-person],
+.agentDraft article {
+  border-top: 1px solid var(--line);
+}
+.agentDraft [data-person],
+.agentDraft article {
+  padding-block: 12px;
+}
+.agentDraft details > small {
+  margin-bottom: 12px;
+}
+.agentDraft summary {
+  padding-block: 11px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.agentDraft [data-preview] {
+  border-top: 1px solid var(--line);
+}
+.agentDraft [data-preview]:empty {
+  display: none;
+}
+.agentDraft [data-status]:not(:empty) {
+  padding: 12px 0;
+  font-size: 14px;
+}
+.agentDraft [data-preview] > h3,
+.agentDraft .draftGroup {
+  margin-block: 20px 8px;
+}
+.agentDraft [data-preview] > h3,
+.agentDraft .draftGroup h3 {
+  font-size: 18px;
+}
+.agentDraft .draftGroup .draftEditor {
+  margin-top: 6px;
+}
+.agentDraft .draftGroup + .draftGroup {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.agentDraft .draftEditor {
+  margin-block: 16px 4px;
+  color: var(--muted);
+}
+.agentDraft textarea {
+  color: var(--ink);
+  line-height: 1.65;
+  min-height: 100px;
+}
+.agentDraft a {
+  padding-block: 10px;
+  text-underline-offset: 3px;
+}
+.agentDraft footer [type=submit] {
+  margin-inline-end: auto;
+}
+.agentDraft .draftTrend {
+  margin-top: 22px;
+  font-size: 14px;
+}
+.agentDraft .draftTrend .green {
+  color: color-mix(in srgb, var(--green) 88%, var(--ink));
+}
+.agentDraft .draftTrend .row span::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  background: currentColor;
+}
+.agentDraft .draftTrend .blue::before {
+  border-radius: 50%;
+}
+.draftChart {
+  display: block;
+  width: 100%;
+  max-height: 230px;
+  margin-block: 4px 12px;
+  fill: var(--muted);
+  font-size: 10px;
+}
+.draftRank {
+  padding-block: 8px;
+}
+.draftRank strong {
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  dialog.agentDraft {
+    width: 100%;
+    max-height: 94dvh;
+  }
+  .agentDraft .draftFilters {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    column-gap: 10px;
+  }
+  .agentDraft .draftFilters label:last-child {
+    grid-column: 1 / -1;
+  }
+  .agentDraft .dialogHead,
+  .agentDraft footer {
+    padding: 10px 16px;
+  }
+  .agentDraft footer {
+    gap: 6px;
+  }
+  .agentDraft footer button {
+    padding-inline: 11px;
+  }
+  .agentDraft .draftTrend {
+    gap: 6px;
+  }
+  .draftChart {
+    font-size: 13px;
+  }
+  .draftActions button {
+    min-height: 44px;
+  }
+}
+@media (max-width: 369px) {
+  .agentDraft .draftFilters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .agentDraft footer {
+    padding-inline: 10px;
+  }
+  .agentDraft footer button {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+}
